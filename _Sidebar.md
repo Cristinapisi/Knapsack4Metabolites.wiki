@@ -1,7 +1,7 @@
 # Contents:
 
 * [Home][Home]
-* [Documentation]:
+* Documentation:
  * Nothing yet
 * Minutes for meetings: 
 (chronologically)
