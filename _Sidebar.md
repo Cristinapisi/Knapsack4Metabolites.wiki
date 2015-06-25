@@ -1,9 +1,9 @@
 # Contents:
 
-* [Home][Home]
-* Documentation:
+* **[Home][Home]**
+* **Documentation:**
  * Nothing yet
-* Minutes for meetings: 
+* **Minutes for meetings:**
 (chronologically)
  * [22 June - Monday][22 June]
  * [29 June - Monday][29 June]
