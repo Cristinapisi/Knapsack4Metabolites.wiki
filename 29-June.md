@@ -4,9 +4,15 @@ Meeting with Simon at 12:30
 
 ## Accomplished:
 
-* managed to set this repository with R and RStudio. 
+* Got a cool name that no one else has: Knapsack4Metabolites.
 
-RStudio does not seem to work well on the university computers, probably because I have a temporary guest account. Hopefully, except for some version control issues which cannot be solved (but I don't need an IDE for that) everything else will work fine. Alternatively, I can use my own laptop exclusively.  
+* Managed to set this R repository. 
+
+* Decided on an IDE: RStudio.
+
+ RStudio does not seem to work well on the university computers, probably because like everyone else I have a temporary guest account. Hopefully, except for some version control issues which cannot be solved (but I don't need an IDE for that) everything else will work fine. Alternatively, I can use my own laptop exclusively.  
+
+* Started this extremely informative wiki
 
 ## Questions:
 
